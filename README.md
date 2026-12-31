@@ -39,7 +39,7 @@ This report covers in-store sales only. Online sales are not included.
 - book_list.txt: book titles and authors
 
 ## Video
-Link coming soon
+https://drive.google.com/file/d/1yiPN-UG_9T5b_XSRqktzVRqBN-1zf-DY/view?usp=sharing
 
 ## Image Source
 Book cover: [Barnes & Noble](https://www.barnesandnoble.com/w/harry-potter-and-the-sorcerers-stone-j-k-rowling/1100036321)
